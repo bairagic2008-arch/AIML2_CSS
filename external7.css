@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 200px;
+    border: 2px solid black;
+}
+.item{
+    background-color: lightblue;
+    padding: 30px;
+    margin: 15px;
+    height:100px ;
+}
